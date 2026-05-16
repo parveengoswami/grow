@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>The Brown Cup</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins',sans-serif;
+    }
+
+    body{
+      background:#f5eee6;
+      color:#2d1b12;
+    }
+
+    /* NAVBAR */
+
+    nav{
+      width:100%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:20px 8%;
+      position:fixed;
+      top:0;
+      z-index:1000;
+      background:#3b2418;
+    }
+
+    .logo{
+      color:#fff;
+      font-size:28px;
+      font-weight:700;
+    }
+
+    .logo span{
+      color:#d9a066;
+    }
+
+    nav ul{
+      display:flex;
+      gap:30px;
+      list-style:none;
+    }
+
+    nav ul li a{
+      text-decoration:none;
+      color:white;
+      font-weight:500;
+      transition:0.3s;
+    }
+
+    nav ul li a:hover{
+      color:#d9a066;
+    }
+
+    /* HERO */
+
+    .hero{
+      height:100vh;
+      background:
+      linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+      url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1600&auto=format&fit=crop');
+      background-size:cover;
+      background-position:center;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      padding:20px;
+    }
+
+    .hero-content h1{
+      color:white;
+      font-size:70px;
+      margin-bottom:20px;
+    }
+
+    .hero-content p{
+      color:#f2f2f2;
+      font-size:20px;
+      margin-bottom:30px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:14px 35px;
+      background:#d9a066;
+      color:white;
+      text-decoration:none;
+      border-radius:50px;
+      transition:0.3s;
+      font-weight:600;
+    }
+
+    .btn:hover{
+      background:#b57d45;
+      transform:scale(1.05);
+    }
+
+    /* ABOUT */
+
+    .about{
+      padding:100px 8%;
+      display:flex;
+      gap:50px;
+      align-items:center;
+      flex-wrap:wrap;
+    }
+
+    .about img{
+      width:500px;
+      max-width:100%;
+      border-radius:20px;
+    }
+
+    .about-text{
+      flex:1;
+    }
+
+    .section-title{
+      font-size:45px;
+      margin-bottom:20px;
+      color:#3b2418;
+    }
+
+    .about-text p{
+      line-height:1.8;
+      color:#555;
+    }
+
+    /* MENU */
+
+    .menu{
+      padding:100px 8%;
+      background:#fff;
+      text-align:center;
+    }
+
+    .menu-container{
+      margin-top:50px;
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:30px;
+    }
+
+    .menu-card{
+      background:#f5eee6;
+      padding:25px;
+      border-radius:20px;
+      transition:0.3s;
+    }
+
+    .menu-card:hover{
+      transform:translateY(-10px);
+    }
+
+    .menu-card img{
+      width:100%;
+      height:220px;
+      object-fit:cover;
+      border-radius:15px;
+      margin-bottom:20px;
+    }
+
+    .menu-card h3{
+      margin-bottom:10px;
+      font-size:24px;
+    }
+
+    .price{
+      color:#b57d45;
+      font-size:20px;
+      font-weight:600;
+    }
+
+    /* GALLERY */
+
+    .gallery{
+      padding:100px 8%;
+      text-align:center;
+    }
+
+    .gallery-container{
+      margin-top:40px;
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:20px;
+    }
+
+    .gallery-container img{
+      width:100%;
+      border-radius:20px;
+      height:300px;
+      object-fit:cover;
+    }
+
+    /* CONTACT */
+
+    .contact{
+      background:#3b2418;
+      color:white;
+      padding:100px 8%;
+      text-align:center;
+    }
+
+    .contact p{
+      margin-top:15px;
+      font-size:18px;
+    }
+
+    footer{
+      background:#2b180f;
+      color:#bbb;
+      text-align:center;
+      padding:20px;
+    }
+
+    /* RESPONSIVE */
+
+    @media(max-width:768px){
+
+      nav{
+        flex-direction:column;
+        gap:15px;
+      }
+
+      .hero-content h1{
+        font-size:45px;
+      }
+
+      .section-title{
+        font-size:35px;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+
+  <nav>
+    <div class="logo">The <span>Brown</span> Cup</div>
+
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+
+  <section class="hero">
+
+    <div class="hero-content">
+      <h1>The Brown Cup ☕</h1>
+
+      <p>
+        Fresh Coffee • Warm Vibes • Perfect Moments
+      </p>
+
+      <a href="#menu" class="btn">Explore Menu</a>
+    </div>
+
+  </section>
+
+  <!-- ABOUT -->
+
+  <section class="about" id="about">
+
+    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=1200&auto=format&fit=crop">
+
+    <div class="about-text">
+
+      <h2 class="section-title">About Us</h2>
+
+      <p>
+        Welcome to The Brown Cup — a cozy cafe where every sip tells a story.
+        We serve premium coffee, delicious snacks, and unforgettable moments.
+        Whether you're working, relaxing, or hanging out with friends, our cafe
+        is designed to give you comfort and positive vibes.
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- MENU -->
+
+  <section class="menu" id="menu">
+
+    <h2 class="section-title">Our Special Menu</h2>
+
+    <div class="menu-container">
+
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1200&auto=format&fit=crop">
+        <h3>Cappuccino</h3>
+        <p class="price">₹149</p>
+      </div>
+
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?q=80&w=1200&auto=format&fit=crop">
+        <h3>Cold Coffee</h3>
+        <p class="price">₹179</p>
+      </div>
+
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?q=80&w=1200&auto=format&fit=crop">
+        <h3>Chocolate Cake</h3>
+        <p class="price">₹199</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- GALLERY -->
+
+  <section class="gallery" id="gallery">
+
+    <h2 class="section-title">Cafe Gallery</h2>
+
+    <div class="gallery-container">
+
+      <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?q=80&w=1200&auto=format&fit=crop">
+
+      <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=1200&auto=format&fit=crop">
+
+      <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200&auto=format&fit=crop">
+
+    </div>
+
+  </section>
+
+  <!-- CONTACT -->
+
+  <section class="contact" id="contact">
+
+    <h2 class="section-title">Contact Us</h2>
+
+    <p>📍 Sirsa, Haryana, India</p>
+    <p>📞 +91 98765 43210</p>
+    <p>📧 thebrowncup@gmail.com</p>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer>
+    © 2026 The Brown Cup | All Rights Reserved
+  </footer>
+
+</body>
+</html>
